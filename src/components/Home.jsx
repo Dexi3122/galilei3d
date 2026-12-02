@@ -201,14 +201,11 @@ function Home({ onEnter }) {
             textAlign: 'justify'
           }}>
             <p style={{ margin: '0 0 20px 0' }}>
-              Dopo le giornate di Open Day di quest'anno (13/12/25 e 10/01/26), durante le quali abbiamo avuto il piacere di 
-              accogliervi e condividere dal vivo tante delle nostre attività, abbiamo sentito il desiderio di raccontarci anche in 
-              un altro modo.
-            </p>
-
-            <p style={{ margin: '0 0 20px 0' }}>
-              Nasce così il nostro <strong>Open Day digitale</strong>, pensato per tutte le famiglie che vogliono conoscere il nostro liceo, 
-              anche a chi non ha potuto essere presente di persona.
+              In previsione dell'Open Day di quest'anno (12 dicembre 2026 e 9 gennaio 2027), in cui avremo il piacere di
+              accogliervi e condividere con voi dal vivo tante delle nostre attività, abbiamo pensato di raccontarci anche in
+              un modo diverso. Nasce così il nostro <strong>Open Day Digitale</strong>, pensato per tutte le famiglie che
+              vogliono conoscere il nostro liceo e anche per chi non potrà essere presente di persona. Un modo in più per
+              entrare nella nostra scuola, conoscerci e scoprire chi siamo, ovunque voi siate.
             </p>
 
             <p style={{ margin: '0 0 40px 0' }}>
